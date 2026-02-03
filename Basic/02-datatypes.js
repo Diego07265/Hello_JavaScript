@@ -1,55 +1,46 @@
-/*
-Clase 17 - Tipos de datos
-Vídeo: https://youtu.be/1glVfFxj8a4?t=3599
-*/
+// tipos de datos primitivos en JavaScript
 
-// Tipos de datos primitivos
+// String (Cadena de texto)
 
-// Cadenas de texto (string)
 let myName = "Brais Moure"
-let alias = 'MoureDev'
-let email = `braismoure@mouredev.com`
+let alias = 'Mouredev'
+let email = 'braismoure@mouredev.com'
 
 // Números (number)
-let age = 37 // Entero
-let height = 1.77 // Decimal
 
-// Booleanos (boolean)
+let age = 37 //Entero
+let height = 1.75 //Decimal
+
+// Boolean (Booleano)
 let isTeacher = true
 let isStudent = false
 
-// Undefined
-let undefinedValue
-console.log(undefinedValue)
+//Undefined
+let UndefinedValue
+console.log(UndefinedValue) 
 
 // Null
 let nullValue = null
 
 // Symbol
-
-let mySymbol = Symbol("mysymbol")
+let mySymbol = Symbol('mySymbol')
 
 // BigInt
 
-let myBigInt = BigInt(817239871289371986589716389471628379612983761289376129)
-let myBigInt2 = 817239871289371986589716389471628379612983761289376129n
+let myBigInt = BigInt(9007199254741991)
+let myBigInt2 = 9007199254741991n
 
-// Mostramos los tipos de datos
-console.log(typeof myName)
-console.log(typeof alias)
-console.log(typeof email)
+// Mostrar tipos de datos 
 
-console.log(typeof age)
-console.log(typeof height)
+console.log(typeof myName) //string
+console.log(typeof alias) //string
+console.log(typeof email) //string
 
-console.log(typeof isTeacher)
-console.log(typeof isStudent)
+console.log(typeof age) //number
+console.log(typeof height) //number
 
-console.log(typeof undefinedValue)
+console.log(typeof isTeacher) //boolean
+console.log(typeof isStudent) //boolean
 
-console.log(typeof nullValue)
-
-console.log(typeof mySymbol)
-
-console.log(typeof myBigInt)
-console.log(typeof myBigInt2)
+console.log(typeof UndefinedValue) //undefined
+console.log(typeof nullValue) //object
